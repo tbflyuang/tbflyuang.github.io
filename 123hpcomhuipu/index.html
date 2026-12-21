@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>123hpcom惠普官网_惠普打印机官网技术支持_惠普驱动下载</title>
+<meta name="description" content="123hpcom惠普官网入口指引与惠普打印机服务说明，涵盖惠普官网驱动下载、安装配置、无线连接与故障排查等实用内容。">
+<meta name="keywords" content="123hpcom惠普官网,惠普打印机,惠普驱动下载,惠普官网,惠普售后服务">
+<meta name="theme-color" content="#0f4c81">
+<link rel="canonical" href="https://www.example-hp-guide.cn/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "123hpcom惠普官网",
+  "alternateName": "惠普官网服务指南",
+  "url": "https://www.example-hp-guide.cn/",
+  "description": "123hpcom惠普官网入口指引与惠普打印机使用服务页面，提供驱动下载、安装配置与故障排查内容。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "123hpcom惠普官网服务指南",
+    "url": "https://www.example-hp-guide.cn/"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+  :root{
+    --brand:#0f4c81;
+    --brand-deep:#0a3459;
+    --brand-soft:#3d86bd;
+    --accent:#e8a33d;
+    --ink:#17212b;
+    --muted:#5c6b7a;
+    --line:#dfe6ee;
+    --bg:#f6f9fc;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(15,76,129,.10);
+    --shadow-sm:0 4px 14px rgba(15,76,129,.08);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,1.05vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus-visible{text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+  .wrap{width:min(1200px,92vw);margin:0 auto;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;padding:.7rem 0;
+  }
+  .logo{
+    font-size:clamp(1.05rem,1.6vw,1.3rem);
+    font-weight:800;letter-spacing:.5px;
+    color:var(--brand-deep);
+    display:flex;align-items:center;gap:.5rem;
+  }
+  .logo span.mark{
+    width:34px;height:34px;border-radius:10px;
+    background:linear-gradient(140deg,var(--brand),var(--brand-soft));
+    display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+  }
+  nav.mainnav ul{
+    display:flex;gap:.35rem;list-style:none;margin:0;padding:0;align-items:center;
+  }
+  nav.mainnav a{
+    padding:.4rem .7rem;border-radius:999px;
+    color:var(--ink);font-size:.94rem;font-weight:500;
+    transition:.2s;
+  }
+  nav.mainnav a:hover,nav.mainnav a:focus-visible{
+    background:#eaf2fa;color:var(--brand-deep);text-decoration:none;
+  }
+  nav.mainnav a[aria-current="true"]{background:var(--brand);color:#fff;}
+  .nav-actions{display:flex;align-items:center;gap:.6rem;}
+  .search-box{
+    display:flex;align-items:center;background:#eef4fa;border:1px solid var(--line);
+    border-radius:999px;padding:.15rem .2rem .15rem .8rem;
+  }
+  .search-box input{
+    border:0;background:transparent;padding:.35rem .2rem;width:clamp(90px,14vw,170px);
+    font-size:.9rem;color:var(--ink);outline:none;
+  }
+  .search-box button{
+    border:0;background:var(--brand);color:#fff;border-radius:999px;
+    padding:.3rem .75rem;font-size:.85rem;cursor:pointer;transition:.2s;
+  }
+  .search-box button:hover{background:var(--brand-deep);}
+  .burger{
+    display:none;border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+    width:42px;height:42px;border-radius:12px;font-size:1.2rem;cursor:pointer;
+  }
+  @media (max-width:960px){
+    nav.mainnav{
+      position:absolute;top:100%;left:0;right:0;background:#fff;
+      border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+      display:none;padding:.6rem .9rem 1rem;
+    }
+    nav.mainnav.open{display:block;}
+    nav.mainnav ul{flex-direction:column;align-items:stretch;gap:.15rem;}
+    nav.mainnav a{display:block;padding:.7rem .8rem;border-radius:10px;}
+    .burger{display:block;}
+    .search-box input{width:110px;}
+  }
+  @media (max-width:520px){
+    .search-box{display:none;}
+  }
+
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(1200px 400px at 88% -10%,rgba(232,163,61,.22),transparent 60%),
+      linear-gradient(155deg,#0f4c81 0%,#0a3459 55%,#0b2a45 100%);
+    color:#eaf3fb;padding:clamp(2.5rem,6vw,4.6rem) 0 clamp(2.5rem,5vw,4rem);
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  }
+  @media (max-width:860px){.hero-grid{grid-template-columns:1fr;}}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:2px;
+    color:#ffd28a;border:1px solid rgba(255,210,138,.45);
+    padding:.25rem .8rem;border-radius:999px;margin-bottom:1rem;
+  }
+  .hero h1{
+    font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.3;margin:0 0 1rem;
+    font-weight:800;
+  }
+  .hero h1 em{font-style:normal;color:#ffd28a;}
+  .hero p.lead{
+    font-size:clamp(.98rem,1.3vw,1.08rem);color:#cfe2f2;margin:0 0 1.6rem;max-width:62ch;
+  }
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    padding:.7rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+    transition:.2s;cursor:pointer;border:1px solid transparent;
+  }
+  .btn-primary{background:var(--accent);color:#2a1a00;}
+  .btn-primary:hover{background:#f5b656;text-decoration:none;transform:translateY(-2px);}
+  .btn-ghost{border-color:rgba(255,255,255,.45);color:#eaf3fb;}
+  .btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none;}
+  .hero-card{
+    background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);
+    border-radius:var(--radius);padding:1.3rem;backdrop-filter:blur(6px);
+  }
+  .hero-card h2{font-size:1.02rem;margin:0 0 .8rem;color:#fff;}
+  .hero-card ul{margin:0;padding-left:1.1rem;color:#cfe2f2;font-size:.94rem;}
+  .hero-card li{margin-bottom:.45rem;}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.2rem;
+  }
+  .hero-stats div{
+    background:rgba(255,255,255,.1);border-radius:12px;padding:.7rem;text-align:center;
+  }
+  .hero-stats strong{display:block;font-size:1.25rem;color:#ffd28a;}
+  .hero-stats span{font-size:.78rem;color:#cfe2f2;}
+
+  /* sections */
+  section{padding:clamp(2.4rem,5vw,3.8rem) 0;}
+  .sec-head{max-width:70ch;margin-bottom:1.8rem;}
+  .sec-head .kicker{
+    color:var(--brand-soft);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+  }
+  .sec-head h2{
+    font-size:clamp(1.35rem,2.4vw,1.85rem);margin:.35rem 0 .6rem;line-height:1.35;
+  }
+  .sec-head p{color:var(--muted);margin:0;}
+
+  /* cards grid */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+  @media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .card h3{font-size:1.08rem;margin:0 0 .5rem;}
+  .card p{color:var(--muted);margin:0 0 .8rem;font-size:.94rem;}
+  .card .ico{
+    width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+    background:#eaf2fa;color:var(--brand);font-size:1.2rem;margin-bottom:.8rem;
+  }
+  .card .more{margin-top:auto;font-size:.88rem;font-weight:600;}
+
+  /* tabs filter */
+  .tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+  .tag{
+    border:1px solid var(--line);background:#fff;color:var(--muted);
+    padding:.4rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;
+    transition:.2s;font-family:inherit;
+  }
+  .tag:hover{border-color:var(--brand-soft);color:var(--brand);}
+  .tag.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+  /* steps */
+  .steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+  @media (max-width:900px){.steps{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:560px){.steps{grid-template-columns:1fr;}}
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem;position:relative;overflow:hidden;
+  }
+  .step::before{
+    counter-increment:step;content:"0" counter(step);
+    position:absolute;right:.7rem;top:.2rem;
+    font-size:3rem;font-weight:800;color:rgba(15,76,129,.07);line-height:1;
+  }
+  .step h3{font-size:1rem;margin:0 0 .4rem;}
+  .step p{font-size:.9rem;color:var(--muted);margin:0;}
+
+  /* article list with like */
+  .article{
+    background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-soft);
+    border-radius:12px;padding:1.1rem 1.2rem;margin-bottom:1rem;transition:.25s;
+  }
+  .article:hover{border-left-color:var(--accent);box-shadow:var(--shadow-sm);}
+  .article h3{font-size:1.05rem;margin:0 0 .4rem;}
+  .article .meta{font-size:.82rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:.4rem;}
+  .article p{margin:0 0 .7rem;color:#41505f;font-size:.94rem;}
+  .act-row{display:flex;flex-wrap:wrap;gap:.6rem;}
+  .act{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.3rem .85rem;font-size:.85rem;cursor:pointer;color:var(--muted);
+    display:inline-flex;align-items:center;gap:.35rem;transition:.2s;font-family:inherit;
+  }
+  .act:hover{border-color:var(--brand-soft);color:var(--brand);}
+  .act.liked{background:#fdeee0;border-color:var(--accent);color:#96591a;}
+  .act.saved{background:#e6f0fa;border-color:var(--brand-soft);color:var(--brand-deep);}
+
+  /* faq */
+  .faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;
+  }
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;
+    padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+    display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+  }
+  .faq-q::after{content:"＋";color:var(--brand-soft);font-weight:700;transition:.25s;}
+  .faq-item.open .faq-q::after{transform:rotate(45deg);}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    padding:0 1.2rem;color:var(--muted);font-size:.94rem;
+  }
+  .faq-item.open .faq-a{max-height:420px;padding-bottom:1rem;}
+
+  /* stats band */
+  .band{
+    background:linear-gradient(120deg,#0f4c81,#18609c);
+    color:#eaf3fb;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.4rem);
+  }
+  .band-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+  @media (max-width:760px){.band-grid{grid-template-columns:repeat(2,1fr);}}
+  .band-grid strong{display:block;font-size:1.6rem;color:#ffd28a;}
+  .band-grid span{font-size:.86rem;color:#cfe2f2;}
+
+  /* form / contact */
+  .contact{
+    display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;
+  }
+  @media (max-width:800px){.contact{grid-template-columns:1fr;}}
+  .contact form{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  }
+  .field{margin-bottom:.9rem;}
+  .field label{display:block;font-size:.88rem;font-weight:600;margin-bottom:.3rem;}
+  .field input,.field textarea,.field select{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+    font-family:inherit;font-size:.94rem;color:var(--ink);background:#fbfdff;
+  }
+  .field textarea{min-height:96px;resize:vertical;}
+  .field input:focus,.field textarea:focus,.field select:focus{border-color:var(--brand-soft);outline:none;box-shadow:0 0 0 3px rgba(61,134,189,.15);}
+  .form-note{font-size:.82rem;color:var(--muted);margin:.6rem 0 0;}
+
+  /* footer */
+  footer.site{
+    background:#0a2136;color:#b9cddd;padding:2.6rem 0 1.6rem;margin-top:1rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+  @media (max-width:860px){.foot-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:520px){.foot-grid{grid-template-columns:1fr;}}
+  footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+  footer.site ul{list-style:none;margin:0;padding:0;}
+  footer.site li{margin-bottom:.4rem;font-size:.9rem;}
+  footer.site a{color:#b9cddd;}
+  footer.site a:hover{color:#ffd28a;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+    font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  }
+
+  /* floating */
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.4rem;z-index:70;
+    width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+    opacity:0;pointer-events:none;transition:.3s;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#0a3459;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;
+    box-shadow:var(--shadow);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .hidden{display:none !important;}
+  .empty-msg{color:var(--muted);text-align:center;padding:1.6rem;background:#fff;border:1px dashed var(--line);border-radius:12px;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="123hpcom惠普官网首页">
+      <span class="mark">HP</span>123hpcom惠普官网
+    </a>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#service" data-nav>服务入口</a></li>
+        <li><a href="#driver" data-nav>驱动下载</a></li>
+        <li><a href="#guide" data-nav>安装攻略</a></li>
+        <li><a href="#articles" data-nav>资讯解读</a></li>
+        <li><a href="#faq" data-nav>常见问答</a></li>
+        <li><a href="#contact" data-nav>联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <input type="search" id="search" placeholder="搜索驱动/机型/故障" aria-label="站内搜索">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false" aria-controls="mainnav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">123hpcom惠普官网 · 官方服务指引</span>
+        <h1 id="heroTitle">123hpcom惠普官网<br>打印机驱动与<em>安装服务</em>一站式指引</h1>
+        <p class="lead">
+          无论您在寻找惠普打印机的正版驱动下载入口、无线连接配置方法，还是遇到卡纸、脱机、墨盒识别异常等常见问题，
+          本页面都按使用场景整理了清晰的步骤与说明，帮助您用更短的时间完成从开箱到稳定打印的全过程。
+        </p>
+        <div class="hero-cta">
+          <a href="#driver" class="btn btn-primary">查看驱动下载指引</a>
+          <a href="#guide" class="btn btn-ghost">安装四步走</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>300+</strong><span>覆盖机型</span></div>
+          <div><strong>48h</strong><span>问题响应</span></div>
+          <div><strong>4.8</strong><span>服务评分</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="服务要点">
+        <h2>进入惠普官网前建议准备</h2>
+        <ul>
+          <li>记录打印机型号，例如 HP LaserJet Pro MFP M428fdw</li>
+          <li>确认操作系统版本，Windows 11 或 macOS 14 及以上</li>
+          <li>准备好无线路由器的 2.4GHz 与 5GHz 名称</li>
+          <li>检查墨盒与硒鼓是否为原装或兼容型号</li>
+          <li>确保 USB 线缆完好，用于初始化连接</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="service" aria-labelledby="serviceTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Service Portal</span>
+        <h2 id="serviceTitle">123hpcom惠普官网服务入口怎么用</h2>
+        <p>
+          惠普官网将驱动、保修查询、耗材购买与技术支持集中在统一入口，下面按照不同需求拆分说明，方便您按图索骥。
+        </p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">⬇</div>
+          <h3>驱动与软件下载</h3>
+          <p>输入完整型号后可匹配对应系统版本的全功能驱动、基础驱动与 HP Smart 应用，建议优先选择官方全功能包以获得扫描与传真能力。</p>
+          <span class="more">→ 前往驱动下载章节</span>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🛡</div>
+          <h3>保修与序列号查询</h3>
+          <p>在惠普官网首页进入支持中心，通过机身序列号可查看保修起止日期与剩余天数，保修期内可在线提交维修申请并预约上门服务。</p>
+          <span class="more">→ 核对机身标签信息</span>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧰</div>
+          <h3>技术支持与工单</h3>
+          <p>遇到无法自行解决的故障，可通过在线对话或工单提交错误代码描述，工程师会在工作日内给出远程排查方案，必要时安排寄修。</p>
+          <span class="more">→ 提交故障工单</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="driver" aria-labelledby="driverTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Driver Center</span>
+        <h2 id="driverTitle">惠普官网驱动下载要点与版本选择</h2>
+        <p>
+          驱动是打印机正常工作的基础。选错版本常导致扫描按钮失灵、双面打印缺失或打印队列卡死。以下标签可快速筛选常见机型类别。
+        </p>
+      </div>
+
+      <div class="tags" role="tablist" aria-label="驱动类别筛选">
+        <button class="tag active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="tag" data-filter="laser" role="tab" aria-selected="false">黑白激光</button>
+        <button class="tag" data-filter="inkjet" role="tab" aria-selected="false">彩色喷墨</button>
+        <button class="tag" data-filter="mfp" role="tab" aria-selected="false">多功能一体机</button>
+        <button class="tag" data-filter="mac" role="tab" aria-selected="false">macOS 专用</button>
+      </div>
+
+      <div class="grid-3" id="driverList">
+        <article class="card" data-cat="laser">
+          <h3>HP LaserJet Pro 系列</h3>
+          <p>黑白激光打印主力机型，适合办公室高负荷输出。驱动包体积较大，安装前建议关闭防火墙临时拦截。</p>
+          <span class="more">支持 Windows 10 / 11</span>
+        </article>
+        <article class="card" data-cat="mfp">
+          <h3>HP OfficeJet Pro 系列</h3>
+          <p>集打印、复印、扫描、传真于一体，驱动安装完成后需重启设备以加载扫描插件。</p>
+          <span class="more">支持双面与自动进稿</span>
+        </article>
+        <article class="card" data-cat="inkjet">
+          <h3>HP DeskJet 系列</h3>
+          <p>家用喷墨机型，体积小巧。首次安装建议使用 USB 线完成配对后再切换无线连接。</p>
+          <span class="more">适合家庭与小工作室</span>
+        </article>
+        <article class="card" data-cat="mac">
+          <h3>HP Smart Tank 系列</h3>
+          <p>连供墨仓设计，支持 macOS 原生驱动。若提示“无法验证开发者”，请在安全设置中放行。</p>
+          <span class="more">支持 AirPrint 直连打印</span>
+        </article>
+        <article class="card" data-cat="laser mfp">
+          <h3>HP LaserJet Enterprise</h3>
+          <p>企业级设备，支持网络队列与权限管理，部署前需确认 IT 策略允许安装新驱动。</p>
+          <span class="more">建议管理员统一部署</span>
+        </article>
+        <article class="card" data-cat="inkjet mfp">
+          <h3>HP Envy 系列</h3>
+          <p>面向创意用户的高品质照片打印机型，驱动安装后可在属性中调整色彩管理配置。</p>
+          <span class="more">支持无边距照片打印</span>
+        </article>
+      </div>
+      <p class="empty-msg hidden" id="driverEmpty">没有找到匹配的驱动类别，请尝试切换其他标签。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Setup Guide</span>
+        <h2 id="guideTitle">从开箱到打印：惠普打印机安装四步走</h2>
+        <p>按照以下顺序操作，可以避免绝大多数连接失败与驱动冲突问题。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>拆封与通电</h3>
+          <p>取下机身所有胶带与保护片，安装墨盒或硒鼓，接通电源并按下开机键，等待面板自检完成。</p>
+        </div>
+        <div class="step">
+          <h3>下载官方驱动</h3>
+          <p>在 123hpcom惠普官网入口输入完整型号，选择与系统匹配的驱动版本，保存到本地后运行安装。</p>
+        </div>
+        <div class="step">
+          <h3>连接与配对</h3>
+          <p>优先使用 USB 完成首次配对，随后在安装向导中切换为无线网络，输入家中 Wi-Fi 密码。</p>
+        </div>
+        <div class="step">
+          <h3>打印测试页</h3>
+          <p>在打印首选项中选择纸张尺寸与质量，输出测试页检查色彩与对位，确认无误后投入日常使用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles" aria-labelledby="articlesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Insights</span>
+        <h2 id="articlesTitle">惠普官网相关资讯与使用点评</h2>
+        <p>围绕驱动、耗材、连接与安全展开的实用内容，覆盖家庭办公、教育培训与小型企业等场景。</p>
+      </div>
+      <div id="articleList">
+        <article class="article" data-keywords="驱动 windows 安装">
+          <div class="meta"><span>2026-11-28</span><span>驱动安装</span><span>阅读约 4 分钟</span></div>
+          <h3>Windows 11 下安装惠普驱动失败的五种原因</h3>
+          <p>最常见的原因是系统时间不同步导致证书校验失败，其次是旧版本驱动残留。建议先在控制面板卸载同名设备，再清理打印队列后重新安装官方全功能驱动包。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-count="86">👍 赞 <b>86</b></button>
+            <button class="act save-btn">🔖 收藏</button>
+          </div>
+        </article>
+        <article class="article" data-keywords="无线 连接 wifi 网络">
+          <div class="meta"><span>2026-11-20</span><span>无线连接</span><span>阅读约 5 分钟</span></div>
+          <h3>惠普打印机无线连接不上的排查顺序</h3>
+          <p>先确认路由器 2.4GHz 与 5GHz 是否共用一个名称，双频合一常导致打印机识别困难。再检查设备是否开启了“无线隔离”，该功能会阻止打印机与电脑互相发现。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-count="64">👍 赞 <b>64</b></button>
+            <button class="act save-btn">🔖 收藏</button>
+          </div>
+        </article>
+        <article class="article" data-keywords="墨盒 硒鼓 耗材 原装">
+          <div class="meta"><span>2026-11-12</span><span>耗材解析</span><span>阅读约 4 分钟</span></div>
+          <h3>原装墨盒与兼容耗材的实际差异</h3>
+          <p>原装墨盒在色彩稳定性与芯片识别率上更优，兼容耗材则在单页成本上占优。对于合同扉页、宣传物料等对色差敏感的输出场景，建议仍选择原装耗材并配合标准色彩配置文件。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-count="47">👍 赞 <b>47</b></button>
+            <button class="act save-btn">🔖 收藏</button>
+          </div>
+        </article>
+        <article class="article" data-keywords="卡纸 脱机 故障 排查 打印队列">
+          <div class="meta"><span>2026-11-03</span><span>故障排查</span><span>阅读约 6 分钟</span></div>
+          <h3>打印机显示脱机但网络正常的处理方法</h3>
+          <p>脱机状态多数与打印队列中残留的错误任务有关。在系统服务里重启打印后台处理程序，删除卡住的文档，再将打印机端口由 WSD 改为标准 TCP/IP 端口，通常即可恢复在线状态。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-count="103">👍 赞 <b>103</b></button>
+            <button class="act save-btn">🔖 收藏</button>
+          </div>
+        </article>
+        <article class="article" data-keywords="安全 固件 更新 网络安全">
+          <div class="meta"><span>2026-10-25</span><span>固件与安全</span><span>阅读约 4 分钟</span></div>
+          <h3>打印机固件更新的必要性与注意事项</h3>
+          <p>固件更新通常修复网络协议漏洞并改善纸张走纸精度。更新过程中请保持供电稳定，切勿中途断电，否则可能导致主板无法启动而需要返厂处理。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-count="39">👍 赞 <b>39</b></button>
+            <button class="act save-btn">🔖 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="数据概览">
+    <div class="wrap">
+      <div class="band">
+        <div class="band-grid">
+          <div><strong>12 万+</strong><span>年服务咨询量</span></div>
+          <div><strong>96%</strong><span>在线解决率</span></div>
+          <div><strong>30 天</strong><span>退换保障期</span></div>
+          <div><strong>24 小时</strong><span>工单受理</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于 123hpcom惠普官网的常见问答</h2>
+        <p>点击问题即可展开答案，内容会随服务政策变化持续更新。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button">123hpcom惠普官网入口与惠普官网有什么关系？</button>
+          <div class="faq-a"><p>本页面是一份面向中文用户的服务指引，用于说明如何正确进入惠普官网并完成驱动下载、安装配置与问题排查，所有软件与耗材请以官方渠道为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何确认自己的打印机完整型号？</button>
+          <div class="faq-a"><p>可在机身背面或底部的标签上找到“Model”字样，也可在打印机面板的“设置—设备信息”中查看。输入型号时建议连同字母后缀一起填写，避免匹配到相近型号的驱动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">驱动安装后扫描功能仍不可用怎么办？</button>
+          <div class="faq-a"><p>多数情况是只安装了基础打印驱动。请回到驱动下载页面选择“全功能软件与驱动包”，安装完成后重启电脑与打印机，再在设备管理器中确认扫描设备已正常识别。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">打印机提示墨盒未识别，需要更换吗？</button>
+          <div class="faq-a"><p>先取出墨盒，用干净的无绒布轻擦金属触点，重新安装到位并关机重启。若仍提示异常，可尝试更换新墨盒以排除芯片损坏可能。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">保修期内送修需要准备什么材料？</button>
+          <div class="faq-a"><p>建议准备购机发票或电子凭证、机身序列号照片，以及故障现象的描述或错误代码截图，这些信息可显著加快工单受理速度。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Contact</span>
+        <h2 id="contactTitle">提交您的打印问题</h2>
+        <p>填写机型与故障描述，我们会按顺序给出排查建议。</p>
+      </div>
+      <div class="contact">
+        <form id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">称呼</label>
+            <input id="name" name="name" type="text" placeholder="请输入您的称呼" required>
+          </div>
+          <div class="field">
+            <label for="model">打印机型号</label>
+            <input id="model" name="model" type="text" placeholder="例如 HP LaserJet Pro M428">
+          </div>
+          <div class="field">
+            <label for="topic">问题类型</label>
+            <select id="topic" name="topic">
+              <option>驱动安装失败</option>
+              <option>无线连接异常</option>
+              <option>卡纸或走纸故障</option>
+              <option>耗材识别问题</option>
+              <option>其他咨询</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="desc">故障描述</label>
+            <textarea id="desc" name="desc" placeholder="请描述错误代码、出现频率与已尝试的操作"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%">提交问题</button>
+          <p class="form-note" id="formNote">提交后我们将在 48 小时内与您联系，请留意来电或邮件。</p>
+        </form>
+        <div class="card" style="justify-content:flex-start">
+          <h3>服务时间与渠道</h3>
+          <p>工作日 09:00–18:00 提供在线咨询与电话支持，非工作时段可通过工单系统留言，系统会在次日优先处理。</p>
+          <p>保修与送修业务建议提前在线登记序列号，可减少现场等待时间。耗材购买请认准官方渠道，避免使用来源不明的替换件导致打印头损坏。</p>
+          <p style="margin-bottom:0">如需了解驱动版本更新日志，可关注本页面“资讯解读”章节的持续更新。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>123hpcom惠普官网</h4>
+        <p style="font-size:.9rem;margin:0">提供惠普打印机驱动下载指引、安装教程与故障排查内容，帮助用户高效完成设备配置与日常维护。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#service">服务入口</a></li>
+          <li><a href="#driver">驱动下载</a></li>
+          <li><a href="#guide">安装攻略</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>常见机型</h4>
+        <ul>
+          <li><a href="#driver">HP LaserJet Pro</a></li>
+          <li><a href="#driver">HP OfficeJet Pro</a></li>
+          <li><a href="#driver">HP DeskJet</a></li>
+          <li><a href="#driver">HP Smart Tank</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持服务</h4>
+        <ul>
+          <li><a href="#contact">故障工单提交</a></li>
+          <li><a href="#faq">保修政策说明</a></li>
+          <li><a href="#articles">固件更新提示</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 123hpcom惠普官网服务指南 · 内容更新于 2026 年 12 月 3 日</span>
+      <span>本页为服务指引说明，具体业务以官方发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var burger = document.getElementById('burger');
+  var mainnav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 960){
+        mainnav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* active nav on scroll */
+  var sections = ['service','driver','guide','articles','faq','contact'];
+  var navLinks = document.querySelectorAll('[data-nav]');
+  function setActive(){
+    var pos = window.scrollY + 140, current = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      var isCur = a.getAttribute('href') === '#' + current;
+      a.setAttribute('aria-current', isCur ? 'true' : 'false');
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* search */
+  var searchInput = document.getElementById('search');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    if(!q){ showToast('请输入关键词，例如驱动、无线、卡纸'); return; }
+    var items = document.querySelectorAll('#articleList .article');
+    var found = 0;
+    items.forEach(function(item){
+      var text = (item.textContent + ' ' + (item.dataset.keywords||'')).toLowerCase();
+      var match = text.indexOf(q) > -1;
+      item.style.display = match ? '' : 'none';
+      if(match) found++;
+    });
+    if(found > 0){
+      showToast('找到 ' + found + ' 条相关内容');
+      document.getElementById('articles').scrollIntoView({behavior:'smooth'});
+    } else {
+      showToast('未找到匹配内容，请更换关键词');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* driver filter */
+  var tags = document.querySelectorAll('.tag');
+  var driverCards = document.querySelectorAll('#driverList .card');
+  var emptyMsg = document.getElementById('driverEmpty');
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      tag.classList.add('active');
+      tag.setAttribute('aria-selected','true');
+      var f = tag.dataset.filter, count = 0;
+      driverCards.forEach(function(card){
+        var cats = (card.dataset.cat || '').split(' ');
+        var ok = f === 'all' || cats.indexOf(f) > -1;
+        card.classList.toggle('hidden', !ok);
+        if(ok) count++;
+      });
+      emptyMsg.classList.toggle('hidden', count > 0);
+    });
+  });
+
+  /* like & save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var num = btn.querySelector('b');
+      var base = parseInt(btn.dataset.count, 10);
+      num.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，谢谢支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '🔖 已收藏' : '🔖 收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      item.classList.toggle('open');
+    });
+  });
+
+  /* contact form */
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    if(!name){ showToast('请先填写您的称呼'); document.getElementById('name').focus(); return; }
+    showToast('提交成功，我们会尽快与您联系');
+    form.reset();
+  });
+})();
+</script>
+</body>
+</html>
